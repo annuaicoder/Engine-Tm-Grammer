@@ -1,0 +1,10 @@
+{
+  "name": "Engine",
+  "scopeName": "source.engine",
+  "patterns": [
+    { "match": "\\b(if|else|while|for)\\b", "name": "keyword.control.engine" },
+    { "match": "\\b(show)\\b", "name": "support.function.engine" },
+    { "match": "\".*?\"", "name": "string.quoted.double.engine" },
+    { "match": "#.*$", "name": "comment.line.number-sign.engine" }
+  ]
+}
